@@ -1,0 +1,8 @@
+# .dockerignore
+BACKEND/target/
+BACKEND/.git/
+*.md
+.env
+.vscode/
+BACKEND/.idea/
+BACKEND/*.iml
